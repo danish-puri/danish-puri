@@ -1,7 +1,6 @@
 # Hi, I'm Danish 👋
 
-I'm a computer engineering student at **NYU**. I build computer vision systems for real cameras, unreliable networks, and busy streets—and tools for the things I enjoy, from chess to drawing.
-
+I'm a computer engineering student at **NYU**. 
 ### Selected work
 
 - **[GateWatch](https://github.com/danish-puri/GateWatch)** — Vehicle and pedestrian logging from campus CCTV in Kathmandu, built to run unattended on a CPU-only server.
