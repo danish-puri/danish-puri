@@ -14,4 +14,4 @@ I'm a computer engineering student at **NYU**.
 
 ### Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/danishpuri/) · [dp3858@nyu.edu](mailto:dp3858@nyu.edu)
+[LinkedIn](https://www.linkedin.com/in/danishpuri/) · [danish.puri@nyu.edu](mailto:dp3858@nyu.edu)
